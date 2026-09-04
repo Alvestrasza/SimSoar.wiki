@@ -1,0 +1,18 @@
+## SimSoar User Guide
+
+- [Home](Home)
+- [Getting started](Getting-Started)
+- [Navigation and account](Navigation-and-Account)
+- [Profile and preferences](Pilot-Profile-and-Preferences)
+- [Uploading IGC flights](Uploading-IGC-Flights)
+- [Finding and comparing flights](Finding-and-Comparing-Flights)
+- [Understanding analysis](Understanding-Flight-Analysis)
+- [Replay and maps](Flight-Replay-and-Maps)
+- [Sharing and community](Sharing-Stories-and-Community)
+- [Pilots, clubs, and following](Pilots-Clubs-and-Following)
+- [Competitions and leagues](Competitions-Leagues-and-Segments)
+- [Tasks and CUP files](Tasks-and-CUP-Files)
+- [Notifications and badges](Notifications-Badges-and-Levels)
+- [Privacy and moderation](Privacy-Visibility-and-Moderation)
+- [Public API](Public-API)
+- [FAQ](FAQ-and-Troubleshooting)
