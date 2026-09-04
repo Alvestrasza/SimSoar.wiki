@@ -15,4 +15,5 @@
 - [Notifications and badges](Notifications-Badges-and-Levels)
 - [Privacy and moderation](Privacy-Visibility-and-Moderation)
 - [Public API](Public-API)
+- [Security and trust](Security-and-Trust)
 - [FAQ](FAQ-and-Troubleshooting)

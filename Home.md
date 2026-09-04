@@ -1,6 +1,6 @@
 # SimSoar User Guide
 
-Welcome to the SimSoar user guide for version **0.4.40**.
+Welcome to the SimSoar user guide for version **0.6.0**.
 
 SimSoar is a community portal for virtual glider pilots. It stores IGC flight logs, derives reproducible soaring metrics, provides interactive maps and replays, and supports pilot profiles, clubs, competitions, leagues, tasks, segments, and community features.
 
@@ -22,6 +22,7 @@ SimSoar is a community portal for virtual glider pilots. It stores IGC flight lo
 - [Notifications, badges, and levels](Notifications-Badges-and-Levels)
 - [Privacy, visibility, and moderation](Privacy-Visibility-and-Moderation)
 - [Public API](Public-API)
+- [Security and trust](Security-and-Trust)
 - [FAQ and troubleshooting](FAQ-and-Troubleshooting)
 
 ## Important limitation
