@@ -1,0 +1,1 @@
+SimSoar user documentation is being initialized.
